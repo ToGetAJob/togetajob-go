@@ -9,7 +9,7 @@ a minute per caller; a free API key raises that to 600 a minute.
 ## Install
 
 ```sh
-go get github.com/DoctorHammer/togetajob-go
+go get github.com/ToGetAJob/togetajob-go
 ```
 
 Requires Go 1.23 or newer. The module has no dependencies.
@@ -24,7 +24,7 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/DoctorHammer/togetajob-go"
+	"github.com/ToGetAJob/togetajob-go"
 )
 
 func main() {
